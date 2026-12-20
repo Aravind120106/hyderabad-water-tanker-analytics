@@ -6,7 +6,7 @@ An interactive Power BI dashboard analysing water tanker demand across Hyderabad
 
 **1. Project overview**
 
-Hyderabad residents book water tankers through HMWSSB (Hyderabad Metropolitan Water Supply and Sewerage Board). This project turns the published tanker booking data into a dashboard that shows where demand is concentrated, which sections are busiest, and how demand changes between periods.
+The dataset records water tanker bookings handled by HMWSSB (Hyderabad Metropolitan Water Supply and Sewerage Board). This project turns the published tanker booking data into a dashboard that shows where demand is concentrated, which sections are busiest, and how demand changes between periods.
 
 **2. Business questions answered**
 
@@ -81,33 +81,4 @@ Hyderabad_Water_Analysis.sql includes:
 1. Download Hyderabad_Urban_Water_Intelligence.pbix and open it in Power BI Desktop.
 2. Use the Year, Month and Division slicers to filter.
 3. Click any bar to cross-filter the other visuals; click it again to clear.
-4. To rebuild the SQL model, load Hyderabad_Tanker_Master.csv into stg_tanker_master and run Hyderabad_Water_Analysis.sql in order.
-
-**11. Limitations**
-
-- Only three periods are available, so the findings are seasonal snapshots, not a yearly trend
-- The data records bookings and deliveries only. Fulfilment is close to 100%, so it cannot show delays, cancellations or service quality, and the analysis focuses on demand patterns
-- Section names are used as published (for example "KONDAPUR (DIV 15)")
-- Divisions 11, 17 and 26 to 32 do not appear in the source data
-
-**12. Possible next steps**
-
-- Add more months to show a full-year trend
-- Add population or area data per section to measure demand per resident
-- Add booking time or delivery time data to analyse service performance
-
-**13. Repository files**
-
-- Hyderabad_Urban_Water_Intelligence.pbix: Power BI dashboard
-- Hyderabad_Water_Analysis.sql: SQL model and analysis queries
-- Hyderabad_Tanker_Master.csv and the three monthly CSV files: data
-- dashboard_overview.png: dashboard screenshot
-- .gitignore: keeps Power BI local cache files out of the repository
-
-**14. Data source and credit**
-
-Data published by HMWSSB. Please credit the original source and follow its terms of use.
-
-**15. Author**
-
-Aravind | https://github.com/Aravind120106
+4. To rebuild the SQL model, load Hyderabad_Tanker_Master.csv into
